@@ -7,6 +7,9 @@ Variable   | Description | Example | Result
 `$game`    | Game name  | `$game speedrun done in $gametime` | `Zelda speedrun done in 4:20`
 `$category`| Category name | `$game speedrun ($category)` | `Zelda speedrun (Any%)`
 `$segment` | Segment name (empty if highlighting a full run) | `$game - $segment in $gametime` | `Skyrim - Helgen in 0:50`
+`$day`     | Day the run ended, with leading zeros     | `$day/$month/$year` | `22/06/2017`
+`$month`   | Month the run ended, with leading zeros   | `$month/$day/$year` | `06/22/2017`
+`$year`    | Year the run ended, in the `YYYY` format  | `$year-$month-$day` | `2017-06-22`
 
 
 ## Blocks
